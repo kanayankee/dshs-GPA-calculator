@@ -19,12 +19,12 @@ export default function ResultArea({ average, hasViolations, promotable }: Resul
     <div>
       <div className={className}>
         <div className="text-lg font-medium">あなたの加重平均は{average.toFixed(2)}です。</div>
-        <div className="text-sm text-gray-600 mt-1">※学内推薦の基準は4.00以上です。 {promotable}</div>
+        {/* <div className="text-sm text-gray-600 mt-1">※学内推薦の基準は4.00以上です。 {promotable}</div> */}
       </div>
 
       {promotable && (
         <div className="p-4 rounded-md text-center bg-blue-50 border border-blue-200 mt-2">
-          <div className="text-lg font-medium">進級条件を満たしています。</div>
+          <div className="text-lg font-medium">成績による進級条件は満たしています。</div>
           <ul className="list-disc pl-5 mt-2 text-left list-none">
               <li>✔︎評価1の科目はありません。</li>
               <li>✔︎評価2･3の科目は半数以下です。</li>
